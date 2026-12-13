@@ -22,3 +22,7 @@ FishingSimTests.exe
 All 13 tests passed with MSVC 14.44. [FishingSimTests.cpp](FishingSimTests.cpp) runs the same five minutes as one update, 18,000 frames and an irregular sequence of updates. It compares the random state, phases and catches. Other tests restore 10,500 synthetic fish and reject corrupt snapshots without changing the current collection.
 
 The sample excludes the Unreal Engine application, graphics, sound and disk storage. The large collection test checks simulation logic only. Restoring a snapshot discards any fractional tick below 50 ms.
+
+## Interface design tool
+
+I used a separate [browser sketchpad](ui-sketch/README.md) to plan the fishing interface. Its standalone JavaScript module handles zoom, coordinate transforms and selection across overlapping shapes. The editor and simulation run independently.
